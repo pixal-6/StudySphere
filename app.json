@@ -1,4 +1,17 @@
 {
-  "name": "StudySphere",
-  "displayName": "StudySphere"
+  "expo": {
+    "name": "StudySphere",
+    "slug": "studysphere",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "web": {
+      "bundler": "metro"
+    }
+  }
 }
